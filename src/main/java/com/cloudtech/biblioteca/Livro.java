@@ -5,14 +5,14 @@ public class Livro {
     private String titulo;
     private String autor;
     private String editora;
-    private int ano;
+    private Integer ano;
     private String categoria;
     private String status;
 
     public Livro() {
     }
 
-    public Livro(Long id, String titulo, String autor, String editora, int ano, String categoria, String status) {
+    public Livro(Long id, String titulo, String autor, String editora, Integer ano, String categoria, String status) {
         this.id = id;
         this.titulo = titulo;
         this.autor = autor;
@@ -54,11 +54,11 @@ public class Livro {
         this.editora = editora;
     }
 
-    public int getAno() {
+    public Integer getAno() {
         return ano;
     }
 
-    public void setAno(int ano) {
+    public void setAno(Integer ano) {
         this.ano = ano;
     }
 

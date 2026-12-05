@@ -56,7 +56,7 @@ public class LivroController {
                 if (dadosAtualizados.getTitulo() != null) livro.setTitulo(dadosAtualizados.getTitulo());
                 if (dadosAtualizados.getAutor() != null) livro.setAutor(dadosAtualizados.getAutor());
                 if (dadosAtualizados.getEditora() != null) livro.setEditora(dadosAtualizados.getEditora());
-                if (dadosAtualizados.getAno() != 0) livro.setAno(dadosAtualizados.getAno());
+                if (dadosAtualizados.getAno() != null && dadosAtualizados.getAno() != 0) livro.setAno(dadosAtualizados.getAno());
                 if (dadosAtualizados.getCategoria() != null) livro.setCategoria(dadosAtualizados.getCategoria());
                 if (dadosAtualizados.getStatus() != null) livro.setStatus(dadosAtualizados.getStatus());
                 return ResponseEntity.ok(livro);
